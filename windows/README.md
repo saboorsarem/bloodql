@@ -26,6 +26,12 @@ of our own and there is no Electron or web view underneath.
 
 ![Running a query](docs/screenshot-results.png)
 
+## Download the EXE
+
+A prebuilt Windows x86-64 executable is attached to the fork's release:
+[BloodQL for Windows 0.1.0](https://github.com/saboorsarem/bloodql/releases/tag/windows-v0.1.0).
+Download `BloodQL-0.1.0-windows-x86_64.exe` and run it.
+
 ## Build it
 
 Needs the same things Blood on Windows needs:
